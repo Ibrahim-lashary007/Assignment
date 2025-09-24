@@ -1,0 +1,5 @@
+{
+  "name": "LabMate",
+  "description": "An application that automatically generates code for a given lab task, displays the code and its output, and exports everything as a downloadable PDF with a screenshot.",
+  "requestFramePermissions": []
+}
